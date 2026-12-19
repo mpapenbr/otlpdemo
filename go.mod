@@ -30,7 +30,7 @@ require (
 	go.opentelemetry.io/otel/sdk/metric v1.48.0
 	go.opentelemetry.io/otel/trace v1.48.0
 	go.uber.org/zap v1.28.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	gopkg.in/yaml.v3 v3.0.1
 	moul.io/zapfilter v1.7.0
 )
